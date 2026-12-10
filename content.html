@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deepfakes &amp; Detection | Synthetic Truth</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo">SYNTHETIC<span>TRUTH</span></a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="content.html" class="active">Deepfakes &amp; Detection</a></li>
+          <li><a href="resources.html">Verification Guide</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="page-banner fade-in">
+      <div class="container">
+        <span class="badge">In-Depth Analysis</span>
+        <h1>How AI Misinformation Spreads &amp; How to Spot It</h1>
+        <p>Explore real-world impacts of synthetic media and test your eye with our interactive detection lab.</p>
+      </div>
+    </section>
+
+    <!-- Visual Red Flags Section -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">5 Visual &amp; Audio Clues of AI-Generated Media</h2>
+        <div class="grid-2">
+          <article class="card">
+            <h3>1. Anatomical &amp; Detail Glitches</h3>
+            <p>AI generators often struggle with fine structural details. Zoom in on hands, fingers, teeth, earrings, or eyeglasses—look for merged fingers, asymmetric jewelry, or blurry edges.</p>
+          </article>
+          <article class="card">
+            <h3>2. Unnatural Skin &amp; Lighting</h3>
+            <p>Synthetic portraits frequently look overly airbrushed or waxy. Check shadows and reflections in eyes or glasses; AI often casts shadows in conflicting directions.</p>
+          </article>
+          <article class="card">
+            <h3>3. Garbled Background Text</h3>
+            <p>Street signs, clothing logos, or book covers in the background of AI photos often contain warped, unreadable, or nonsensical letters.</p>
+          </article>
+          <article class="card">
+            <h3>4. Deepfake Video &amp; Voice Cues</h3>
+            <p>In deepfake videos, watch for stiff facial expressions, unnatural blinking, lip-sync delays, or robotic breathing pauses in cloned voices.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Feature: Spot the AI-Generated Case -->
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Interactive Challenge: Which One Is AI-Generated?</h2>
+        <p class="section-intro">
+          Inspect the two scenarios below. Click on the scenario card or expand the reveal button to see which one is real and which one is AI-fabricated!
+        </p>
+
+        <!-- Round 1 -->
+        <div class="quiz-box">
+          <h3>Round 1: Viral News Visuals</h3>
+          <div class="grid-2">
+            <div class="quiz-card">
+              <div class="visual-mock mock-a" role="img" aria-label="Illustration of a dramatic purple storm over a city skyline with warped street signs">
+                <span class="mock-tag">Sample A</span>
+                <p class="mock-caption">"Viral photo showing a glowing purple tornado hitting downtown—posted by an anonymous account with zero news coverage."</p>
+              </div>
+              <details class="reveal-drawer">
+                <summary>Check Sample A</summary>
+                <p class="result-ai"><strong>AI-GENERATED!</strong> Clues: Dramatic lighting too cinematic to be real, warped street signs in the background, and no credible news outlet reported the event.</p>
+              </details>
+            </div>
+
+            <div class="quiz-card">
+              <div class="visual-mock mock-b" role="img" aria-label="Illustration of a standard weather satellite radar map from an official agency">
+                <span class="mock-tag">Sample B</span>
+                <p class="mock-caption">"Weather advisory photo shared by the official meteorological agency with timestamp, location metadata, and local news verification."</p>
+              </div>
+              <details class="reveal-drawer">
+                <summary>Check Sample B</summary>
+                <p class="result-real"><strong>AUTHENTIC!</strong> Clues: Published by a verified official source, consistent metadata, and corroborated by multiple independent reporters.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+
+        <!-- Round 2 -->
+        <div class="quiz-box">
+          <h3>Round 2: Celebrity &amp; Public Figure Announcements</h3>
+          <div class="grid-2">
+            <div class="quiz-card">
+              <div class="visual-mock mock-b" role="img" aria-label="Illustration of an official press conference transcript">
+                <span class="mock-tag">Sample A</span>
+                <p class="mock-caption">"Live broadcast interview uploaded on a verified news network's official channel with natural pauses and matching lip movement."</p>
+              </div>
+              <details class="reveal-drawer">
+                <summary>Check Sample A</summary>
+                <p class="result-real"><strong>AUTHENTIC!</strong> Clues: Hosted on an official verified channel with natural speech cadence and consistent lighting.</p>
+              </details>
+            </div>
+
+            <div class="quiz-card">
+              <div class="visual-mock mock-a" role="img" aria-label="Illustration of an urgent crypto giveaway video clip">
+                <span class="mock-tag">Sample B</span>
+                <p class="mock-caption">"Urgent video clip of a tech CEO promising to double any cryptocurrency sent within 10 minutes, featuring flat voice tone and stiff blinking."</p>
+              </div>
+              <details class="reveal-drawer">
+                <summary>Check Sample B</summary>
+                <p class="result-ai"><strong>AI DEEPFAKE SCAM!</strong> Clues: High-pressure financial urgency, cloned voice lacking natural emotion, and mismatched lip-syncing.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Clues Checklist -->
+        <div class="checklist-box">
+          <h3>Interactive Quick-Check: Test a Suspicious Post</h3>
+          <p>Click each red flag you notice in a post before sharing it:</p>
+          <div class="check-items">
+            <label class="check-pill">
+              <input type="checkbox">
+              <span>Triggers extreme anger, panic, or urgency</span>
+            </label>
+            <label class="check-pill">
+              <input type="checkbox">
+              <span>No credible news source reports the story</span>
+            </label>
+            <label class="check-pill">
+              <input type="checkbox">
+              <span>Hands, text, or shadows look distorted</span>
+            </label>
+            <label class="check-pill">
+              <input type="checkbox">
+              <span>Account was newly created or anonymous</span>
+            </label>
+          </div>
+          <p class="check-note">If you checked <strong>2 or more</strong> boxes, pause and verify the source before sharing!</p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>IT 111: Introduction to Computing</strong> — Topic 3: AI-Generated Content and Misinformation</p>
+      <p>Developed by John Bryan Pableo, Einstein Erum, and Katrice Dalangbayan | 2026</p>
+    </div>
+  </footer>
+
+</body>
+</html>
